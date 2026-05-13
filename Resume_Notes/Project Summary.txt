@@ -1,0 +1,33 @@
+PROJECT TITLE:
+
+Branch Performance & Banking Operations Analytics Dashboard
+
+TOOLS:
+
+Python (Jupyter Notebook, Pandas, NumPy), SQL Server (SSMS), Power BI, DAX, Excel
+
+RESUME SUMMARY:
+
+Developed an end-to-end banking operations analytics dashboard using Python, SQL Server, and Power BI to analyze branch-wise financial performance from 2016–2021. Performed data cleaning, wide-to-long transformation, feature engineering, and SQL-based analytical querying to evaluate sanctions, disbursements, recoveries, and operational efficiency across banking branches. Built interactive multi-page Power BI dashboards with KPI cards, trend analysis, recovery performance monitoring, and branch-level operational comparison using DAX measures and dynamic filtering.
+
+30-SECOND INTERVIEW SUMMARY:
+
+I developed an end-to-end Branch Performance and Banking Operations Analytics Dashboard using Python, SQL Server, and Power BI. I started by cleaning and transforming branch-wise operational banking datasets in Jupyter Notebook using Pandas, including converting wide-format yearly financial data into long analytical tables. I then imported the cleaned datasets into SQL Server and performed aggregation, ranking, and trend analysis queries to evaluate sanctions, disbursements, recoveries, and branch operational efficiency. Finally, I built interactive multi-page Power BI dashboards using KPI cards, slicers, DAX measures, and trend visualizations to analyze branch performance and recovery efficiency from 2016 to 2021.
+
+KEY INSIGHTS:
+Branch-wise operational performance analyzed across 5 financial years
+Evaluated sanctions, disbursements, and recovery trends
+Built recovery efficiency metrics using recovery rate calculations
+Identified top-performing branches based on operational recovery
+Created year-wise banking operations trend analysis dashboards
+Developed dynamic branch-level comparison reporting
+SQL HIGHLIGHTS:
+Used SQL Server for aggregations, filtering, ranking, and trend analysis
+Identified top branches by recovery and operational efficiency
+Performed yearly sanctions, disbursement, and recovery analysis
+Built branch-level performance comparison queries
+Analyzed recovery rate trends across multiple financial years
+POWER BI DASHBOARD PAGES:
+Executive Operations Overview
+Branch Performance Analysis
+Recovery & Operational Efficiency Insights
